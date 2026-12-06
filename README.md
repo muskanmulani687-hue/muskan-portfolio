@@ -1,2 +1,2 @@
 # muskan-portfolio
-My personal CSE student portfolio website.
+My personal Computer science and engineering student portfolio website.
